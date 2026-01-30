@@ -4,7 +4,8 @@ import {
   getDataById,
   addData,
   updateData,
-  deleteDataById
+  deleteDataById,
+  getUsersRecords
 } from '../db/db.js';
 
 
@@ -12,6 +13,10 @@ let router = Router()
 
 router.get('/', async (req, res) => {
     res.json( await getAllData() )
+})
+
+router.get('/users_records', async (req, res) => {
+    res.json( await getUsersRecords() )
 })
 
 router.get('/:id', async (req, res) => {

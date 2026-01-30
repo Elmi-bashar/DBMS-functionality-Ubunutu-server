@@ -47,6 +47,13 @@ const deleteDataById = async (id) =>
     'DELETE FROM data WHERE id = ?',
     [id]
   );
+
+  const getUsersRecords = async ()=>{
+  const res = await query('CALL users_records')
+  console.log(res)
+  return res[0]
+}
+
 export {
   addData,
   findUser,
@@ -54,7 +61,8 @@ export {
   getDataById,
   updateData,
   deleteDataById,
-  logonUsers
+  logonUsers,
+  getUsersRecords
 }
 
 
