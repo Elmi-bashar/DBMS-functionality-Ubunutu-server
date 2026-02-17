@@ -6,7 +6,7 @@ import {
   updateData,
   deleteDataById,
   getUsersRecords
-} from '../db/db.js';
+} from '../db/mongodb.js';
 
 
 let router = Router()
