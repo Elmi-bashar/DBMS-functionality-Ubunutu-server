@@ -4,14 +4,19 @@ import {
   getDataById,
   addData,
   updateData,
-  deleteDataById
-} from '../db/db.js';
+  deleteDataById,
+  getUsersRecords
+} from '../db/mongodb.js';
 
 
 let router = Router()
 
 router.get('/', async (req, res) => {
     res.json( await getAllData() )
+})
+
+router.get('/users_records', async (req, res) => {
+    res.json( await getUsersRecords() )
 })
 
 router.get('/:id', async (req, res) => {

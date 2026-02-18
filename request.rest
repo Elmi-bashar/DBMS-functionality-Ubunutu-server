@@ -12,9 +12,12 @@ Content-Type: application/json
 GET http://localhost:3000/data
 Authorization: Bearer {{login.response.body.access_token}}
 
+###
+GET http://localhost:3000/data/users_records
+Authorization: Bearer {{login.response.body.access_token}}
 
 ###
-GET http://localhost:3000/data/10
+GET http://localhost:3000/data/2
 Authorization: Bearer {{login.response.body.access_token}}
 
 ###
@@ -23,10 +26,10 @@ Content-Type: application/json
 Authorization: Bearer {{login.response.body.access_token}}
 
 {
-    "id": "6",
-    "Firstname": "Donald",
-    "Surname": "Duck",
-    "userid": "jk"
+    "id": "9",
+    "Firstname": "Bashar",
+    "Surname": "Elmi",
+    "userid": "Elmi-Bashar"
 }
 
 ###
