@@ -20,7 +20,7 @@ security:
   - bearerAuth: []
 
 servers:
-  - url: https://basharu2405734.westeurope.cloudapp.azure.com/doc
+  - url: https://basharu2405734.westeurope.cloudapp.azure.com
   
 tags:
   - name: Sample dataset
